@@ -9,7 +9,7 @@ Heute haben wir die Verbindung zum Roboter hergestellt aber weitere Befehle habe
 
 12.05.22 Heute haben wir es geschafft den Farbsensor der Kamera zum laufen gebracht und wir haben es geschafft das das Auto einmal im Kreis fahren kann. 
 
-19.05.22 
+19.05.22 Heute Probleme versucht zu beheben.
 
 26.05.22 Beweglicher Ferientag
 
